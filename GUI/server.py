@@ -29,9 +29,9 @@ from flask_cors import CORS
 
 from twilio.rest import Client
 
-TWILIO_ACCOUNT_SID = "ACbbe867664983433b64dedc875670e11d"  # Replace with your Twilio Account SID
-TWILIO_AUTH_TOKEN = "6e4cb12c52e1b629fec82cc9f08965b0"  # Replace with your Twilio Auth Token
-TWILIO_PHONE_NUMBER = "+14846964332"  # Replace with your Twilio phone number
+TWILIO_ACCOUNT_SID = ""  # Replace with your Twilio Account SID
+TWILIO_AUTH_TOKEN = ""  # Replace with your Twilio Auth Token
+TWILIO_PHONE_NUMBER = "+"  # Replace with your Twilio phone number
 
 # Sends an SMS notification using Twilio API
 # Parameters:
