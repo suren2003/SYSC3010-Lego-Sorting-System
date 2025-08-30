@@ -1,0 +1,34 @@
+
+
+syntax = "proto3";
+
+package grpcComms;
+
+import "google/protobuf/empty.proto";
+
+// The greeting service definition.
+service grpcComms {
+  rpc TakePhoto (inFrame) returns (google.protobuf.Empty) {}
+
+  rpc RotateToBin (pieceData) returns (google.protobuf.Empty) {}
+
+  rpc StartMovingBelt (google.protobuf.Empty) returns (google.protobuf.Empty) {}
+
+  rpc UpdateConfig (google.protobuf.Empty) returns (google.protobuf.Empty) {}
+
+  rpc ErrorOccured (error) returns (google.protobuf.Empty) {}
+}
+
+// The request message containing the user's name.
+message inFrame {
+  bool inFrame = 1;
+}
+
+message pieceData {
+  string colour = 1;
+}
+
+message error {
+  string errorMessage = 1;
+}
+

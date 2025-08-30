@@ -1,0 +1,9 @@
+*/__pycache__/
+/venv/
+*.pyc
+Firebase/mydbconfig.py
+Firebase/cron.log
+.vscode
+*mydbconfig.py
+Firebase/cron.log
+.vscode

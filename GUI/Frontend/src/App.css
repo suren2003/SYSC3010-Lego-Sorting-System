@@ -1,0 +1,210 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f4f4f4;
+}
+
+.container {
+  width: 1400px; /* Increase the width of the container */
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.title {
+  text-align: center;
+}
+
+.content {
+  display: flex;
+  gap: 20px;
+  height: 100%;
+}
+
+.left-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.right-column {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.lazy-susan {
+  width: 150px;
+  height: 150px;
+  background: #eee;
+  border-radius: 50%;
+  margin: 10px auto;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bin-slot {
+  width: 40px; /* Adjusted width */
+  height: 40px; /* Adjusted height */
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 5px;
+  position: absolute;
+  border-radius: 50%; /* Make the bins circular */
+}
+
+.bin-slot.red {
+  background-color: red;
+}
+
+.bin-slot.blue {
+  background-color: blue;
+}
+
+.bin-slot.green {
+  background-color: green;
+}
+
+.bin-slot.yellow {
+  background-color: rgb(232, 205, 0);
+}
+
+.bin-slot.orange {
+  background-color: orange;
+}
+
+.bin-slot.purple {
+  background-color: purple;
+}
+
+.bin-slot.misc {
+  background-color: gray;
+}
+
+.bin-slot:nth-child(1) {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(0deg) translate(50px) rotate(0deg);
+}
+
+.bin-slot:nth-child(2) {
+  top: 50%;
+  left: 50%;
+  transform: translate(-70%, -50%) rotate(45deg) translate(60px) rotate(-45deg);
+}
+
+.bin-slot:nth-child(3) {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(135deg) translate(60px)
+    rotate(-135deg);
+}
+
+.bin-slot:nth-child(4) {
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(180deg) translate(60px)
+    rotate(-180deg);
+}
+
+.bin-label {
+  color: white;
+  font-weight: bold;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.bin-dropdowns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  margin-left: 10px; /* Reduce the space between the susan and dropdowns */
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #007bff;
+  color: white;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+button:disabled {
+  background: grey;
+  cursor: not-allowed;
+}
+
+.reset {
+  background: #f39c12;
+}
+
+.stop {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 10px;
+}
+
+.stop:disabled {
+  background-color: grey;
+  cursor: not-allowed;
+}
+
+.logs-container {
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.logs-title {
+  margin: 0;
+  padding: 10px;
+  background-color: #f4f4f4;
+  border-bottom: 1px solid #ccc;
+}
+
+.logs-content {
+  max-height: 150px; /* Set a fixed height for the logs container */
+  overflow-y: auto; /* Enable vertical scrolling */
+  padding: 10px;
+  border: 1px solid #ccc; /* Optional: Add a border for better visibility */
+  background-color: #f9f9f9; /* Optional: Add a background color */
+  display: block; /* Ensure the container behaves as a block element */
+}
+
+.bin-config-container {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Center the container */
+}
+
+.additional-inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
